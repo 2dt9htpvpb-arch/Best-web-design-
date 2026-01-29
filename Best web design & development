@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Create To Build | Best Built Websites Online</title>
+
+<style>
+:root {
+  --bg-main: #0b1020;
+  --bg-soft: #0f172a;
+  --accent: #5b8cff;
+  --text-main: #f8fafc;
+  --text-muted: #a1a8b3;
+  --border-soft: rgba(255,255,255,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, var(--bg-main), var(--bg-soft));
+  color: var(--text-main);
+  line-height: 1.75;
+}
+
+/* HERO */
+header {
+  padding: 110px 20px 90px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3.2rem;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+header span {
+  color: var(--accent);
+}
+
+header .tagline {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+header p {
+  max-width: 620px;
+  margin: 26px auto;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 34px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 500;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(91,140,255,0.35);
+}
+
+/* SECTIONS */
+section {
+  padding: 90px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-title h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.section-title p {
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 36px;
+}
+
+.feature {
+  padding: 20px;
+}
+
+.feature h3 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.feature p {
+  color: var(--text-muted);
+}
+
+/* PROCESS */
+.process {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+  text-align: center;
+}
+
+.step {
+  padding: 28px;
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+}
+
+/* FOOTER */
+footer {
+  border-top: 1px solid var(--border-soft);
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: .9rem;
+}
+
+footer strong {
+  color: var(--text-main);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Create <span>To Build</span></h1>
+  <div class="tagline">Best Built Websites Online</div>
+  <p>
+    We build clean, reliable websites that help businesses grow —
+    without unnecessary complexity.
+  </p>
+  <a href="#contact" class="cta">Start Your Website</a>
+</header>
+
+<section>
+  <div class="section-title">
+    <h2>Simple by Design</h2>
+    <p>Everything you need. Nothing you don’t.</p>
+  </div>
+
+  <p style="max-width:760px;margin:auto;text-align:center;color:var(--text-muted);">
+    Create To Build focuses on clarity and ease of use.
+    Our websites are designed so anyone can understand, navigate,
+    and manage them — regardless of technical experience.
+  </p>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>What We Offer</h2>
+    <p>Clear solutions for modern businesses</p>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <h3>Modern Website Design</h3>
+      <p>Clean layouts that guide visitors naturally.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Reliable Development</h3>
+      <p>Fast, responsive websites that work everywhere.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Business-Ready Builds</h3>
+      <p>Professional online presence made simple.</p>
+    </div>
+
+    <div class="feature">
+      <h3>Easy Maintenance</h3>
+      <p>Sites that are straightforward to update and manage.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>How It Works</h2>
+    <p>A straightforward process from start to launch</p>
+  </div>
+
+  <div class="process">
+    <div class="step"><h3>Plan</h3><p>We understand your goals.</p></div>
+    <div class="step"><h3>Design</h3><p>We create a clear layout.</p></div>
+    <div class="step"><h3>Build</h3><p>We develop the site.</p></div>
+    <div class="step"><h3>Launch</h3><p>Your website goes live.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <h2>Let’s Create. Let’s Build.</h2>
+    <p>Ready to get started?</p>
+  </div>
+
+  <p style="text-align:center;">
+    📩 Reach out today and let’s build your website.
+  </p>
+</section>
+
+<footer>
+  <p><strong>Create To Build</strong> — Best Built Websites Online</p>
+</footer>
+
+</body>
+</html>
